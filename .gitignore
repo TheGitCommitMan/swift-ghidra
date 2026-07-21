@@ -1,0 +1,9 @@
+# Compiled binaries
+sg
+
+# OS files
+.DS_Store
+
+# Swift build artefacts
+.build/
+.swiftpm/
